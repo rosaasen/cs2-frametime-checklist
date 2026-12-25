@@ -79,7 +79,11 @@ See [CHECKLIST.md](CHECKLIST.md).
 
 ## Full guide
 
-The full CS2 Frametime Guide 2027 ($9) covers measurement with PresentMon, custom 4:3 resolutions, AMD tuning limits and rollback steps: https://rosaasen.gumroad.com/l/nlydpn
+The full CS2 Frametime Guide 2027 ($9) covers measurement with PresentMon, custom 4:3 resolutions, AMD tuning limits and rollback steps.
+
+**Coming soon.**
+
+<!-- Uncomment when published: The full guide: https://rosaasen.gumroad.com/l/nlydpn -->
 
 ## License
 
