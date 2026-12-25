@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Reports and logs
+*.log
+diag-*.txt
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
